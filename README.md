@@ -3,8 +3,8 @@
 > **🚀 線上直接使用（免安裝、支援手機＆電腦）：**  
 > 👉 **https://wumingmm100.github.io/cap-society-5yr/**
 >
-> **🔗 國三會考四科衝刺系列（頁首一鍵切換）：**  
-> 🔬 [自然科（111–115｜250 題）](https://wumingmm100.github.io/cap-science-5yr/) ｜ 📐 [數學科（111–115｜135 題含非選）](https://wumingmm100.github.io/cap-math-5yr/) ｜ 🌍 **[社會科（111–115｜270 題）](https://wumingmm100.github.io/cap-society-5yr/)** ｜ 🔤 [英文科（111–115｜215 題閱讀）](https://wumingmm100.github.io/cap-english-5yr/)
+> **🔗 國三會考五科全制霸系列（頁首一鍵切換）：**  
+> 🔬 [自然科（111–115｜250 題）](https://wumingmm100.github.io/cap-science-5yr/) ｜ 📐 [數學科（111–115｜135 題含非選）](https://wumingmm100.github.io/cap-math-5yr/) ｜ 🌍 **[社會科（111–115｜270 題）](https://wumingmm100.github.io/cap-society-5yr/)** ｜ 🔤 [英文科（111–115｜215 題閱讀）](https://wumingmm100.github.io/cap-english-5yr/) ｜ 📖 [國文科（111–115｜210 題＋寫作）](https://wumingmm100.github.io/cap-chinese-5yr/)
 
 ---
 
